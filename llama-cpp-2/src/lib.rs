@@ -32,6 +32,8 @@ pub mod gguf;
 pub mod llama_backend;
 pub mod llama_batch;
 #[cfg(feature = "llguidance")]
+pub mod llguidance_ff;
+#[cfg(feature = "llguidance")]
 pub(crate) mod llguidance_sampler;
 mod log;
 pub mod model;
